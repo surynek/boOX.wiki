@@ -1,1 +1,1 @@
-Multi-agent path finding (MAPF), Token Swapping (TSWAP) and related solvers. Among others SMT-based solvers, variants of CBS, and SAT-based solvers are implemented.
+A collection of Multi-agent path finding (MAPF), Token Swapping (TSWAP) and related solvers. Among others SMT-based solvers, variants of CBS, and SAT-based solvers are implemented. The C++ code of each solver is optimized as much as possible. The SAT and SMT-based variants are based on recent Glucose and z3 implementations.
